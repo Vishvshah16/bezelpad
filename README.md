@@ -3,6 +3,8 @@
 Change volume and brightness, copy, paste, cut and take screenshots from the edges of your touchpad, on Mac and Windows.
 Not affiliated with or endorsed by Apple or Microsoft.
 
+Website: [bezelpad.vercel.app](https://bezelpad.vercel.app)
+
 ![Where each gesture is on the touchpad](touchpad-map.png)
 
 ## Gestures
