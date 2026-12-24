@@ -38,7 +38,7 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 
 ## Install on Windows (beta)
 
-The Windows version is new and hasn't been tested on many laptops yet. Please [report](https://github.com/Vishvshah16/bezelpad/issues) anything that doesn't work.
+The Windows version is new and hasn't been tested on a real laptop yet. Please [report](https://github.com/Vishvshah16/bezelpad/issues) anything that doesn't work.
 
 1. Download the `.exe` file from the [latest release](https://github.com/Vishvshah16/bezelpad/releases/latest) and open it.
 2. If Windows shows a SmartScreen warning, click **More info**, then **Run anyway**. It appears because the installer isn't code-signed yet.
