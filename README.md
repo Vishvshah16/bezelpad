@@ -23,6 +23,8 @@ The corners belong to volume and brightness.
 
 ## Install on Mac
 
+Tested and working on a Mac with Apple silicon and macOS 27.
+
 1. Download the `.pkg` file from the [latest release](https://github.com/Vishvshah16/bezelpad/releases/latest) and open it.
 2. macOS will say it can't verify the file, because BezelPad isn't registered with Apple yet. Click **Done**, not Move to Trash.
 3. Open **System Settings → Privacy & Security** and scroll down to **Security**.
